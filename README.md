@@ -15,4 +15,5 @@ flowchart LR
     F --> G
     G --> H[Subscription created]
     H --> I[First box shipped]
+    I --> J[next box delivered]
 ```
